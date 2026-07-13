@@ -233,16 +233,10 @@ storyCardBtn.forEach((btn) => {
 
 
 
-
-
-
-
-
-
 const storySection = document.querySelector(".StorySection");
 
 gsap.to(".ParantCard", {
-    x: () => -(ParantCard.scrollWidth - window.innerWidth+3000),
+    x: () => "-88%",
     duration:1,
     ease: "none",
     scrollTrigger: {
