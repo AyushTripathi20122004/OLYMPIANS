@@ -191,7 +191,7 @@ stories.map((elem)=>{
             ${elem.paragraph}
             </p>
             <div class=" flex flex-col  gap-3 sm:flex-row ">
-                <button class="story-card-btn rounded-md border border-yellow-400 px-6 py-3 text-sm font-semibold uppercase tracking-wide flex  transition bg-yellow-400 text-black ">
+                <button class="story-card-btn rounded-md border border-yellow-400 px-6 py-3 text-sm font-semibold uppercase tracking-wide flex  transition bg-yellow-400 text-[#121C30] ">
                 ${
                   [..."read the story"].map((elem)=>{
                     return `<span class='story-card-chr'>${elem ==' '?'&nbsp':elem}</span>`
@@ -357,3 +357,28 @@ gsap.from(".VideoImg ", {
         pin: true,
     }
   }, ">");
+
+
+  // dust particles animation
+
+  let dustContainer=document.querySelector('.dustContainer');
+
+  for(let i=0;i<50;i++){
+    const particle=document.createElement('div');
+    particle.className='particle';
+
+    particle.style.top=Math.random()*100+"vw";
+    particle.style.left=Math.random()*100+"vw";
+
+    dustContainer.appendChild(particle);
+
+    gsap.to(particle,{
+      y:-window.innerHeight-200,
+      x:'random(-80,80)',
+      opacity:0,
+      duration:gsap.utils.random(10,20),
+      repeat:-1,
+      ease:'none',
+      delay:Math.random()*10
+    });
+  }

@@ -26,12 +26,20 @@
         html {
         scroll-behavior: smooth;
         }
+        .particle{
+            position: fixed;
+            width: 2px;
+            height: 2px;
+            background: yellow;
+            border-radius: 50%;
+            pointer-events: none;
+        }
     </style>
 </head>
 <body>
     <!-- start here -->
     <div id="home" class="mainWrapper relative bg-black ">
-        <nav class="container z-[1]  fixed top-0 mx-auto big-shoulders-stencil flex flex-col gap-4 px-10 py-4 sm:flex-row sm:items-center sm:justify-between bg-black/60 brightness-95 ">
+        <nav class="container z-[1]  fixed top-0 mx-auto big-shoulders-stencil flex flex-col gap-4 px-10 py-4 sm:flex-row sm:items-center sm:justify-between brightness-95 ">
                 <div class="flex flex-col text-white Navlinks overflow-hidden ">
                     <a href="#home" class="text-sm uppercase tracking-wide hover:text-yellow-400 flex gap-2">
                         Home 
@@ -66,12 +74,15 @@
         </nav>
 
         <!-- intro section -->
-        <div class="bg-black text-white relative   h-full w-full  ">
+        <div class="bg-[#131C2F] text-white relative   h-full w-full  ">
             
             <!-- card 1 -->
-            <div class="intro w-full h-full sticky top-0 brightness-95   bg-[url('https://images.unsplash.com/photo-1574359587026-daf1bfd26baa?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-contain bg-right bg-no-repeat">
+            <div class="intro w-full h-full sticky top-0 brightness-95 ">
+                <video loop autoplay muted playsinline class="h-full absolute inset-0 w-full object-cover opacity-80" aria-hidden="true">
+                    <source src="IntroVideo.mp4" type="video/mp4">
+                </video>
                 <!-- all cards here -->
-                <section class="card brightness-95 h-screen  container big-shoulders-stencil relative flex flex-col gap-2  mx-auto px-10 py-20 text-center ">
+                <section class="card brightness-95 h-screen  container big-shoulders-stencil relative  flex flex-col gap-2  mx-auto px-10 py-20 text-center ">
                     <div class=" h-full flex uppercase text-right flex-col w-full items-end  justify-end  ">
                         <p class=" introLeftText mt-4 max-w-sm text-xl text-thin text-gray-200 font-normal leading-relaxed  ">Enter the realm of the Olympians, where divine power, wisdom, and destiny intertwine. From Zeus to Athena, Apollo to Hades, discover the legends that have captivated the world for thousands of years.</p>
                         
@@ -88,7 +99,7 @@
                             Grace carved into marble, the Apollo Belvedere has inspired artists and dreamers for centuries. Representing the Greek god of light, music, and wisdom, it stands as a timeless symbol of beauty, balance, and human excellence. More than a masterpiece, it is a reminder that true art never fades.
                         </p>
                         <div class="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center ">
-                            <a href="#products" class="rounded-md IntoBtn border border-yellow-400 px-6 py-3 text-sm font-semibold uppercase tracking-wide  transition bg-yellow-400 text-black flex">
+                            <a href="#products" class="rounded-md IntoBtn border border-yellow-400 px-6 py-3 text-sm font-semibold uppercase tracking-wide  transition bg-yellow-400 text-[#121C30] flex">
 
                             </a>
                             
@@ -101,27 +112,62 @@
             </div>
 
             <!-- card2 -->
-            <section class="StorySection brightness-95 z-[4] bg-black h-screen px-10 py-5 sticky top-0 overflow-hidden">
-                <h1 class="text-white big-shoulders-stencil text-4xl mb-4">
-                    <span class="text-4xl  text-yellow-500">[</span>
+            <section class="StorySection brightness-95 z-[4] bg-[#121C30] h-screen px-10 py-5 sticky top-0 overflow-hidden">
+                <h1 class="text-yellow-500 big-shoulders-stencil text-4xl mb-4">    
                     LEGENDRY STORIES
-                    <span class="text-4xl  text-yellow-500">]</span>
                 </h1>
-                <div class="ParantCard grid grid-flow-col pl-10 w-max py-2 gap-2 ">
+                <div class="ParantCard grid grid-flow-col pl-10  w-max py-2 gap-2 ">
                 </div>
             </section>
             
             <!-- card 3 -->
             <section class=" VideoHerotext overflow-hidden  h-screen bg-yellow-500 big-shoulders-stencil z-[4] sticky top-0 text-white flex items-center justify-center">
-                <h1 class="uppercase text-black   absolute h-full w-full flex items-center justify-center bg-transparent text-[14rem] font-bold">The Olympians</h1>
+                <h1 class="uppercase text-[#121C30]   absolute h-full w-full flex items-center justify-center bg-transparent text-[14rem] font-bold">The Olympians</h1>
                 
                 <!-- image translation  parant card -->
                 <div class="VideoImg w-full  relative z-[1] h-screen brightness-95 ">
                     
                 </div>
             </section>
-
-            <footer class=" bg-black z-[8] w-full sticky top-0 py-10 gap-12 px-10  big-shoulders-stencil">
+            <!-- form section -->
+            <section class="bg-[#121C30] py-10 h-full px-10 z-[4] sticky top-0">
+                <div class="container mx-auto big-shoulders-stencil text-white max-w-3xl">
+                    <h2 class="text-5xl uppercase text-center text-yellow-500 mb-4">Send Your Prayers to Olympus</h2>
+                    <div class="flex items-center justify-center">
+                        <p class="mb-8 text-sm text-center w-sm text-gray-300">THE GODS LISTEN TO THOSE WHO DATE TO CALL . SHARE OUR PRAYERS , AND LET THE DIVINE HEAR YOU</p>
+                    </div>
+                    <form class="grid gap-6">
+                        <label class="flex flex-col gap-2 text-sm">
+                            <span class="uppercase text-gray-400">Your Name</span>
+                            <input type="text" placeholder="Enter your name" class="rounded-md border border-gray-700 bg-[#0f172a] px-4 py-3 text-white outline-none focus:border-yellow-500" />
+                        </label>
+                        <label class="flex flex-col gap-2 text-sm">
+                            <span class="uppercase text-gray-400">Choose Your God</span>
+                            <select class="rounded-md border border-gray-700 bg-[#0f172a] px-6 py-3 text-white outline-none focus:border-yellow-500">
+                                <option>Zeus</option>
+                                <option>Hera</option>
+                                <option>Athena</option>
+                                <option>Apollo</option>
+                                <option>Artemis</option>
+                                <option>Poseidon</option>
+                                <option>Hades</option>
+                                <option>Demeter</option>
+                                <option>Aphrodite</option>
+                            </select>
+                        </label>
+                        <label class="flex flex-col gap-2 text-sm">
+                            <span class="uppercase text-gray-400">Your Prayers</span>
+                            <textarea rows="5" placeholder="Write your prayer..." class="rounded-md border border-gray-700 bg-[#0f172a] px-4 py-3 text-white outline-none focus:border-yellow-500"></textarea>
+                        </label>
+                        <button type="submit" class="inline-flex items-center justify-center gap-2 rounded-md bg-yellow-500 px-6 py-3 text-sm font-semibold uppercase text-[#121C30] transition hover:bg-yellow-400">
+                            <i class="bi bi-lightning-charge"></i>
+                            Send to Olympus
+                        </button>
+                    </form>
+                </div>
+            </section>
+            
+            <footer class=" bg-[#121C30] border-t border-yellow-500 z-[4] w-full sticky top-0 py-10 gap-12 px-10  big-shoulders-stencil">
                 <div class="flex justify-between w-full ">
                         <!-- Social Links -->
                     <div class="flex gap-6">
@@ -156,6 +202,10 @@
             </footer>
         </div>
         
+        <!-- dist -->
+        <div class="dustContainer z-[99] ">
+
+        </div>
 
     </div>
     
