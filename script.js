@@ -252,7 +252,8 @@ gsap.to(".ParantCard", {
 const VideoImageTl = gsap.timeline({});
 
 VideoImageTl.to(".VideoHerotext h1", {
-    scale: 140,
+    scale: 190,
+    ease:'none',
     scrollTrigger: {
     trigger: ".VideoHerotext",
     start: "2% top",

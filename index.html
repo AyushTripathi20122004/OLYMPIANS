@@ -1,32 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OLYMPIANS</title>
     <!-- Fav icons -->
-    <link rel="icon" type="image/png" sizes="32x32" href="https://nypost.com/wp-content/uploads/sites/2/2024/10/AdobeStock_573083215.jpeg?resize=1536,1024&quality=75&strip=all">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="https://nypost.com/wp-content/uploads/sites/2/2024/10/AdobeStock_573083215.jpeg?resize=1536,1024&quality=75&strip=all">
 
-    <script src="https://unpkg.com/lenis@1.3.25/dist/lenis.min.js"></script> 
+    <script src="https://unpkg.com/lenis@1.3.25/dist/lenis.min.js"></script>
 
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.4/font/bootstrap-icons.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Big+Shoulders+Stencil:opsz,wght@10..72,100..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Big+Shoulders+Stencil:opsz,wght@10..72,100..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 
     <style>
-        .big-shoulders-stencil{
+        .big-shoulders-stencil {
             font-family: "Big Shoulders Stencil", sans-serif;
             font-optical-sizing: auto;
             font-weight: <weight>;
             font-style: normal;
         }
+
         html {
-        scroll-behavior: smooth;
+            scroll-behavior: smooth;
         }
-        .particle{
+
+        .particle {
             position: fixed;
             width: 2px;
             height: 2px;
@@ -36,56 +42,65 @@
         }
     </style>
 </head>
+
 <body>
     <!-- start here -->
     <div id="home" class="mainWrapper relative bg-black ">
-        <nav class="container z-[1]  fixed top-0 mx-auto big-shoulders-stencil flex flex-col gap-4 px-10 py-4 sm:flex-row sm:items-center sm:justify-between brightness-95 ">
-                <div class="flex flex-col text-white Navlinks overflow-hidden ">
-                    <a href="#home" class="text-sm uppercase tracking-wide hover:text-yellow-400 flex gap-2">
-                        Home 
-                        <i class="bi bi-plus"></i>
-                    </a>
-                    <a href="#about" class="text-sm uppercase tracking-wide hover:text-yellow-400 flex gap-2">
-                        About Us 
-                        <i class="bi bi-plus"></i>
-                    </a>
-                    <a href="#products" class="text-sm uppercase tracking-wide hover:text-yellow-400 flex gap-2">
-                        Stories
-                        <i class="bi bi-plus"></i>
-                    </a>
-                    <a href="#contact" class="text-sm uppercase tracking-wide hover:text-yellow-400 flex gap-2">
-                        Contact Us
-                        <i class="bi bi-plus"></i>
-                    </a>
-                </div>
-                <!-- logo -->
-                <div class=" Logo text-8xl text-white text-left  font-semibold uppercase px-3 py-2 flex rounded-md">
-                    
-                </div>
-                <div>
-                    <button class="rounded-md LoginBtn bg-transparent px-4 py-2 text-sm uppercase tracking-wide text-white transition hover:text-yellow-500">
-                        <span class="text-xl  text-yellow-500">[</span>
-                        <span>
-                            Login
-                        </span>
-                        <span class="text-xl  text-yellow-500">]</span>
-                    </button>
-                </div>
+        <nav
+            class="container z-[1]  fixed top-0 mx-auto big-shoulders-stencil flex flex-col gap-4 px-10 py-4 sm:flex-row sm:items-center sm:justify-between brightness-95 ">
+            <div class="flex flex-col text-white Navlinks overflow-hidden ">
+                <a href="#home" class="text-sm uppercase tracking-wide hover:text-yellow-400 flex gap-2">
+                    Home
+                    <i class="bi bi-plus"></i>
+                </a>
+                <a href="#about" class="text-sm uppercase tracking-wide hover:text-yellow-400 flex gap-2">
+                    About Us
+                    <i class="bi bi-plus"></i>
+                </a>
+                <a href="#products" class="text-sm uppercase tracking-wide hover:text-yellow-400 flex gap-2">
+                    Stories
+                    <i class="bi bi-plus"></i>
+                </a>
+                <a href="#contact" class="text-sm uppercase tracking-wide hover:text-yellow-400 flex gap-2">
+                    Contact Us
+                    <i class="bi bi-plus"></i>
+                </a>
+            </div>
+            <!-- logo -->
+            <div class=" Logo text-8xl text-white text-left  font-semibold uppercase px-3 py-2 flex rounded-md">
+
+            </div>
+            <div>
+                <button
+                    class="rounded-md LoginBtn bg-transparent px-4 py-2 text-sm uppercase tracking-wide text-white transition hover:text-yellow-500">
+                    <span class="text-xl  text-yellow-500">[</span>
+                    <span>
+                        Login
+                    </span>
+                    <span class="text-xl  text-yellow-500">]</span>
+                </button>
+            </div>
         </nav>
 
         <!-- intro section -->
         <div class="bg-[#131C2F] text-white relative   h-full w-full  ">
-            
+
             <!-- card 1 -->
             <div class="intro w-full h-full sticky top-0 brightness-95 ">
-                <video loop autoplay muted playsinline class="h-full absolute inset-0 w-full object-cover opacity-80" aria-hidden="true">
+                <video loop autoplay muted playsinline class="h-full absolute inset-0 w-full object-cover opacity-80"
+                    aria-hidden="true">
                     <source src="IntroVideo.mp4" type="video/mp4">
                 </video>
                 <!-- all cards here -->
-                <section class="card brightness-95 h-screen  container big-shoulders-stencil relative  flex flex-col gap-2  mx-auto px-10 py-20 text-center ">
+                <section
+                    class="card brightness-95 h-screen  container big-shoulders-stencil relative  flex flex-col gap-2  mx-auto px-10 py-20 text-center ">
                     <div class=" h-full flex uppercase text-right flex-col w-full items-end  justify-end  ">
-                        <p class=" introLeftText mt-4 max-w-sm text-xl text-thin text-gray-200 font-normal leading-relaxed  ">Enter the realm of the Olympians, where divine power, wisdom, and destiny intertwine. From Zeus to Athena, Apollo to Hades, discover the legends that have captivated the world for thousands of years.</p>
-                        
+                        <p
+                            class=" introLeftText mt-4 max-w-sm text-xl text-thin text-gray-200 font-normal leading-relaxed  ">
+                            Enter the realm of the Olympians, where divine power, wisdom, and destiny intertwine. From
+                            Zeus to Athena, Apollo to Hades, discover the legends that have captivated the world for
+                            thousands of years.</p>
+
                     </div>
                     <div class=" Intro-Left-text w-full flex gap-4 justify-end h-full   flex-col items-start text-left">
 
@@ -96,54 +111,65 @@
                         </h1>
 
                         <p class="max-w-sm text-lg text-thin  ">
-                            Grace carved into marble, the Apollo Belvedere has inspired artists and dreamers for centuries. Representing the Greek god of light, music, and wisdom, it stands as a timeless symbol of beauty, balance, and human excellence. More than a masterpiece, it is a reminder that true art never fades.
+                            Grace carved into marble, the Apollo Belvedere has inspired artists and dreamers for
+                            centuries. Representing the Greek god of light, music, and wisdom, it stands as a timeless
+                            symbol of beauty, balance, and human excellence. More than a masterpiece, it is a reminder
+                            that true art never fades.
                         </p>
                         <div class="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center ">
-                            <a href="#products" class="rounded-md IntoBtn border border-yellow-400 px-6 py-3 text-sm font-semibold uppercase tracking-wide  transition bg-yellow-400 text-[#121C30] flex">
+                            <a href="#products"
+                                class="rounded-md IntoBtn border border-yellow-400 px-6 py-3 text-sm font-semibold uppercase tracking-wide  transition bg-yellow-400 text-[#121C30] flex">
 
                             </a>
-                            
+
                         </div>
                     </div>
 
-                    
+
                 </section>
 
             </div>
 
             <!-- card2 -->
-            <section class="StorySection brightness-95 z-[4] bg-[#121C30] h-screen px-10 py-5 sticky top-0 overflow-hidden">
-                <h1 class="text-yellow-500 big-shoulders-stencil text-4xl mb-4">    
+            <section
+                class="StorySection brightness-95 z-[4] bg-[#121C30] h-screen px-10 py-5 sticky top-0 overflow-hidden">
+                <h1 class="text-yellow-500 big-shoulders-stencil text-4xl mb-4">
                     LEGENDRY STORIES
                 </h1>
-                <div class="ParantCard grid grid-flow-col pl-10  w-max py-2 gap-2 ">
+                <div class="ParantCard grid grid-flow-col pl-10 sticky top-0  w-max py-2 gap-2 ">
                 </div>
             </section>
-            
+
             <!-- card 3 -->
-            <section class=" VideoHerotext overflow-hidden  h-screen bg-yellow-500 big-shoulders-stencil z-[4] sticky top-0 text-white flex items-center justify-center">
-                <h1 class="uppercase text-[#121C30]   absolute h-full w-full flex items-center justify-center bg-transparent text-[14rem] font-bold">The Olympians</h1>
-                
+            <section
+                class=" VideoHerotext overflow-hidden  h-screen bg-yellow-500 big-shoulders-stencil z-[4] sticky top-0 text-white flex items-center justify-center">
+                <h1
+                    class="uppercase text-[#121C30]   absolute h-full w-full flex items-center justify-center bg-transparent text-[14rem] font-bold">
+                    The Olympians</h1>
+
                 <!-- image translation  parant card -->
-                <div class="VideoImg w-full  relative z-[1] h-screen brightness-95 ">
-                    
+                <div class="VideoImg w-full sticky top-0  z-[1] h-screen brightness-95 ">
+
                 </div>
             </section>
             <!-- form section -->
-            <section class="bg-[#121C30] py-10 h-full px-10 z-[4] sticky top-0">
+            <section class="bg-[#121C30] py-10 h-full z-[4] sticky top-0">
                 <div class="container mx-auto big-shoulders-stencil text-white max-w-3xl">
                     <h2 class="text-5xl uppercase text-center text-yellow-500 mb-4">Send Your Prayers to Olympus</h2>
                     <div class="flex items-center justify-center">
-                        <p class="mb-8 text-sm text-center w-sm text-gray-300">THE GODS LISTEN TO THOSE WHO DATE TO CALL . SHARE OUR PRAYERS , AND LET THE DIVINE HEAR YOU</p>
+                        <p class="mb-8 text-sm text-center w-sm text-gray-300">THE GODS LISTEN TO THOSE WHO DATE TO CALL
+                            . SHARE OUR PRAYERS , AND LET THE DIVINE HEAR YOU</p>
                     </div>
                     <form class="grid gap-6">
                         <label class="flex flex-col gap-2 text-sm">
                             <span class="uppercase text-gray-400">Your Name</span>
-                            <input type="text" placeholder="Enter your name" class="rounded-md border border-gray-700 bg-[#0f172a] px-4 py-3 text-white outline-none focus:border-yellow-500" />
+                            <input type="text" placeholder="Enter your name"
+                                class="rounded-md border border-gray-700 bg-[#0f172a] px-4 py-3 text-white outline-none focus:border-yellow-500" />
                         </label>
                         <label class="flex flex-col gap-2 text-sm">
                             <span class="uppercase text-gray-400">Choose Your God</span>
-                            <select class="rounded-md border border-gray-700 bg-[#0f172a] px-6 py-3 text-white outline-none focus:border-yellow-500">
+                            <select
+                                class="rounded-md border border-gray-700 bg-[#0f172a] px-6 py-3 text-white outline-none focus:border-yellow-500">
                                 <option>Zeus</option>
                                 <option>Hera</option>
                                 <option>Athena</option>
@@ -157,37 +183,43 @@
                         </label>
                         <label class="flex flex-col gap-2 text-sm">
                             <span class="uppercase text-gray-400">Your Prayers</span>
-                            <textarea rows="5" placeholder="Write your prayer..." class="rounded-md border border-gray-700 bg-[#0f172a] px-4 py-3 text-white outline-none focus:border-yellow-500"></textarea>
+                            <textarea rows="5" placeholder="Write your prayer..."
+                                class="rounded-md border border-gray-700 bg-[#0f172a] px-4 py-3 text-white outline-none focus:border-yellow-500"></textarea>
                         </label>
-                        <button type="submit" class="inline-flex items-center justify-center gap-2 rounded-md bg-yellow-500 px-6 py-3 text-sm font-semibold uppercase text-[#121C30] transition hover:bg-yellow-400">
+                        <button type="submit"
+                            class="inline-flex items-center justify-center gap-2 rounded-md bg-yellow-500 px-6 py-3 text-sm font-semibold uppercase text-[#121C30] transition hover:bg-yellow-400">
                             <i class="bi bi-lightning-charge"></i>
                             Send to Olympus
                         </button>
                     </form>
                 </div>
             </section>
-            
-            <footer class=" bg-[#121C30] border-t border-yellow-500 z-[4] w-full sticky top-0 py-10 gap-12 px-10  big-shoulders-stencil">
+            <footer class=" bg-[#121C30] mt-2    border-t border-yellow-500 sticky top-0 z-[4] w-full py-10 gap-12 px-10  big-shoulders-stencil">
                 <div class="flex justify-between w-full ">
-                        <!-- Social Links -->
+                    <!-- Social Links -->
                     <div class="flex gap-6">
-                        <a href="https://github.com" target="_blank" class="text-white text-xl hover:text-yellow-500 transition">
+                        <a href="https://github.com" target="_blank"
+                            class="text-white text-xl hover:text-yellow-500 transition">
                             <i class="bi bi-github"></i>
                         </a>
-                        <a href="https://linkedin.com" target="_blank" class="text-white text-xl hover:text-yellow-500 transition">
+                        <a href="https://linkedin.com" target="_blank"
+                            class="text-white text-xl hover:text-yellow-500 transition">
                             <i class="bi bi-linkedin"></i>
                         </a>
-                        <a href="https://twitter.com" target="_blank" class="text-white text-xl hover:text-yellow-500 transition">
+                        <a href="https://twitter.com" target="_blank"
+                            class="text-white text-xl hover:text-yellow-500 transition">
                             <i class="bi bi-twitter"></i>
                         </a>
-                        <a href="https://pinterest.com" target="_blank" class="text-white text-xl hover:text-yellow-500 transition">
+                        <a href="https://pinterest.com" target="_blank"
+                            class="text-white text-xl hover:text-yellow-500 transition">
                             <i class="bi bi-pinterest"></i>
                         </a>
                     </div>
 
                     <!-- Move to Top Button -->
                     <div>
-                        <a href="#home" class="rounded-md  px-6 py-3 text-sm font-semibold uppercase tracking-wide transition  text-white ">
+                        <a href="#home"
+                            class="rounded-md  px-6 py-3 text-sm font-semibold uppercase tracking-wide transition  text-white ">
                             <span class="text-xl text-yellow-500">[</span>
                             <i class="bi bi-arrow-up"></i> Back to Top
                             <span class="text-xl text-yellow-500">]</span>
@@ -197,20 +229,26 @@
 
                 <div class="flex flex-col items-center justify-center">
                     <h1 class="text-9xl uppercase text-yellow-500">Olympians</h1>
-                    <span class="text-white uppercase text-thin text-xl">The god may rest. but their stories endure.</span>
+                    <span class="text-white uppercase text-thin text-xl">The god may rest. but their stories
+                        endure.</span>
                 </div>
             </footer>
         </div>
-        
+
         <!-- dist -->
         <div class="dustContainer z-[99] ">
 
         </div>
 
     </div>
-    
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+        integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script src="script.js"></script>
 </body>
+
 </html>
