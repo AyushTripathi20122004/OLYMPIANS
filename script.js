@@ -181,7 +181,8 @@ const ParantCard=document.querySelector('.ParantCard')
 let html=''
 stories.map((elem)=>{
     let Element=`
-    <div class="group big-shoulders-stencil max-h-[34rem] min-w-[70rem] overflow-hidden   rounded-3xl border border-white/10 bg-white/5 shadow-2xl shadow-black/20  relative transition hover:-translate-y-1 hover:border-yellow-400">
+    <div class="group big-shoulders-stencil overflow-hidden border w-[25rem]
+     h-[50rem] lg:h-[35rem]  lg:w-[70rem]     md:h-[67rem]  md:w-[48rem]  overflow-hidden   rounded-3xl border border-white/10 bg-white/5 shadow-2xl shadow-black/20  relative transition hover:-translate-y-1 hover:border-yellow-400">
         <div class=" h-full ">
             <img src=${elem.image} alt="Greek sculpture" class="h-full w-full object-cover transition duration-500  group-hover:scale-105 opacity-[0.8]"  />
         </div>
@@ -256,7 +257,7 @@ VideoImageTl.to(".VideoHerotext h1", {
     ease:'none',
     scrollTrigger: {
     trigger: ".VideoHerotext",
-    start: "2% top",
+    start: "top top",
     end: "bottom top",
     markers:false,
     scrub: 2,

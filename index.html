@@ -48,7 +48,7 @@
     <div id="home" class="mainWrapper relative bg-black ">
         <nav
             class="container z-[1]  fixed top-0 mx-auto big-shoulders-stencil flex flex-col gap-4 px-10 py-4 sm:flex-row sm:items-center sm:justify-between brightness-95 ">
-            <div class="flex flex-col text-white Navlinks overflow-hidden ">
+            <div class="lg:flex hidden md:flex flex-col text-white Navlinks overflow-hidden  ">
                 <a href="#home" class="text-sm uppercase tracking-wide hover:text-yellow-400 flex gap-2">
                     Home
                     <i class="bi bi-plus"></i>
@@ -70,7 +70,7 @@
             <div class=" Logo text-8xl text-white text-left  font-semibold uppercase px-3 py-2 flex rounded-md">
 
             </div>
-            <div>
+            <div class="lg:block md:block hidden">
                 <button
                     class="rounded-md LoginBtn bg-transparent px-4 py-2 text-sm uppercase tracking-wide text-white transition hover:text-yellow-500">
                     <span class="text-xl  text-yellow-500">[</span>
@@ -94,7 +94,7 @@
                 <!-- all cards here -->
                 <section
                     class="card brightness-95 h-screen  container big-shoulders-stencil relative  flex flex-col gap-2  mx-auto px-10 py-20 text-center ">
-                    <div class=" h-full flex uppercase text-right flex-col w-full items-end  justify-end  ">
+                    <div class=" h-full lg:flex hidden md:flex uppercase text-right flex-col w-full items-end  justify-end  ">
                         <p
                             class=" introLeftText mt-4 max-w-sm text-xl text-thin text-gray-200 font-normal leading-relaxed  ">
                             Enter the realm of the Olympians, where divine power, wisdom, and destiny intertwine. From
@@ -102,7 +102,7 @@
                             thousands of years.</p>
 
                     </div>
-                    <div class=" Intro-Left-text w-full flex gap-4 justify-end h-full   flex-col items-start text-left">
+                    <div class=" Intro-Left-text w-full flex gap-4 justify-end h-full   flex-col lg:items-start items-center md:items-start text-left">
 
                         <h1 class="text-2xl uppercase">
                             <span class="text-3xl text-yellow-500">[</span>
@@ -110,7 +110,7 @@
                             <span class="text-3xl text-yellow-500">]</span>
                         </h1>
 
-                        <p class="max-w-sm text-lg text-thin  ">
+                        <p class="max-w-sm text-lg text-thin lg:text-left md:text-left text-center ">
                             Grace carved into marble, the Apollo Belvedere has inspired artists and dreamers for
                             centuries. Representing the Greek god of light, music, and wisdom, it stands as a timeless
                             symbol of beauty, balance, and human excellence. More than a masterpiece, it is a reminder
@@ -136,7 +136,7 @@
                 <h1 class="text-yellow-500 big-shoulders-stencil text-4xl mb-4">
                     LEGENDRY STORIES
                 </h1>
-                <div class="ParantCard grid grid-flow-col pl-10 sticky top-0  w-max py-2 gap-2 ">
+                <div class="ParantCard grid grid-flow-col pl-10 sticky top-0  w-max  py-2 gap-2 ">
                 </div>
             </section>
 
@@ -144,8 +144,8 @@
             <section
                 class=" VideoHerotext overflow-hidden  h-screen bg-yellow-500 big-shoulders-stencil z-[4] sticky top-0 text-white flex items-center justify-center">
                 <h1
-                    class="uppercase text-[#121C30]   absolute h-full w-full flex items-center justify-center bg-transparent text-[14rem] font-bold">
-                    The Olympians</h1>
+                    class="uppercase text-[#121C30]   absolute h-full w-full flex lg:flex-row md:flex-row flex-col lg:gap-10  items-center justify-center bg-transparent lg:text-[14rem] md:text-[10rem] text-[6rem]   font-bold">
+                   <span>The</span><span> Olympians</span></h1>
 
                 <!-- image translation  parant card -->
                 <div class="VideoImg w-full sticky top-0  z-[1] h-screen brightness-95 ">
@@ -154,13 +154,13 @@
             </section>
             <!-- form section -->
             <section class="bg-[#121C30] py-10 h-full z-[4] sticky top-0">
-                <div class="container mx-auto big-shoulders-stencil text-white max-w-3xl">
+                <div class="container mx-auto big-shoulders-stencil flex flex-col items-center text-white max-w-3xl">
                     <h2 class="text-5xl uppercase text-center text-yellow-500 mb-4">Send Your Prayers to Olympus</h2>
                     <div class="flex items-center justify-center">
                         <p class="mb-8 text-sm text-center w-sm text-gray-300">THE GODS LISTEN TO THOSE WHO DATE TO CALL
                             . SHARE OUR PRAYERS , AND LET THE DIVINE HEAR YOU</p>
                     </div>
-                    <form class="grid gap-6">
+                    <form class="grid gap-6 lg:w-full md:min-w-[50rem] min-w-[25rem]">
                         <label class="flex flex-col gap-2 text-sm">
                             <span class="uppercase text-gray-400">Your Name</span>
                             <input type="text" placeholder="Enter your name"
@@ -194,7 +194,7 @@
                     </form>
                 </div>
             </section>
-            <footer class=" bg-[#121C30] mt-2    border-t border-yellow-500 sticky top-0 z-[4] w-full py-10 gap-12 px-10  big-shoulders-stencil">
+            <footer class=" bg-[#121C30]     border-t border-yellow-500 sticky top-0 z-[4] w-full py-10 gap-12 px-10  big-shoulders-stencil">
                 <div class="flex justify-between w-full ">
                     <!-- Social Links -->
                     <div class="flex gap-6">
